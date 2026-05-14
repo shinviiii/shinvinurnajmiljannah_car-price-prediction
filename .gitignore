@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# Model ML
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System file
+.DS_Store
+Thumbs.db

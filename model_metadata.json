@@ -1,0 +1,28 @@
+{
+  "features": [
+    "Engine_size",
+    "Horsepower",
+    "Fuel_capacity",
+    "Fuel_efficiency",
+    "Vehicle_type"
+  ],
+  "target": "Price_in_thousands",
+  "r2_score": 0.9050844413799414,
+  "rmse": 2.6088392286748947,
+  "n_training": 120,
+  "n_testing": 30,
+  "total_data": 150,
+  "avg_price": 24.308080000000004,
+  "top_car": "Ford",
+  "top_sales": 1365.4,
+  "intercept": 0.9519956361216941,
+  "coefficients": {
+    "Engine_size": 3.228677543399323,
+    "Horsepower": 0.08158613048986915,
+    "Fuel_capacity": 0.2847397665608073,
+    "Fuel_efficiency": -0.14336235664739064,
+    "Vehicle_type": 3.4901169409240165
+  },
+  "author": "Shinvi Nur Najmil Jannah",
+  "npm": "237006008"
+}
